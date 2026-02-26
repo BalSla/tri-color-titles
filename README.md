@@ -21,13 +21,13 @@ Upper text
 - Color Type
 
 The same settings for Central & Bottom texts
-![[TextSet.png]]
+![TextSet.png](TextSet.png)
 
 Flag colors
 - Upper stripe color
 - Central stripe color
 - Bottom stripe color
-![[StripesSet.png]]
+![StripesSet.png](StripesSet.png)
 
 Note: The control names may appear as labels like "Upper text", "Central text", "Bottom text", and "Flag Colors" in the Inspector.
 
@@ -59,3 +59,8 @@ Note: The control names may appear as labels like "Upper text", "Central text", 
 - Title not showing: confirm the file name is `TriColor.setting` and the path is correct.
 - Still missing: restart Resolve and re-open the project.
 - Custom fonts: install the font at OS level and restart Resolve.
+
+## Credits
+
+This preset was built using techniques from:
+- [Grouping Parameters and Creating Custom Pages in Fusion](https://www.youtube.com/watch?v=fagNxubikrg) - Guide on organizing parameters in Fusion presets.
